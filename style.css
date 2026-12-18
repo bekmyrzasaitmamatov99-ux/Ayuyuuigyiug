@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #17243a;
+}
+
+header {
+    background: #101e36;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 12px;
+}
+
+.languages {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.languages button {
+    margin: 0;
+    padding: 10px 18px;
+}
+
+nav {
+    background: #18375e;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #50d9ff;
+}
+
+.hero {
+    background: linear-gradient(135deg, #12345a, #087eaa);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+button {
+    background: #00a8d6;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #087ba4;
+}
+
+section {
+    padding: 55px 8%;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    color: #12345a;
+}
+
+.card, .quiz {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #00000012;
+    line-height: 2;
+}
+
+#answers button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 12px 0;
+    background: #18375e;
+}
+
+#result {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer {
+    background: #101e36;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media(max-width: 600px) {
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+}

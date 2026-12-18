@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коопсуздук борбору</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="languages">
+        <button onclick="changeLanguage('ky')">🇰🇬 KY</button>
+        <button onclick="changeLanguage('ru')">🇷🇺 RU</button>
+        <button onclick="changeLanguage('en')">🇬🇧 EN</button>
+    </div>
+
+    <h1 id="title"></h1>
+    <p id="subtitle"></p>
+</header>
+
+<nav>
+    <a href="#home" id="navHome"></a>
+    <a href="#thief" id="navThief"></a>
+    <a href="#scam" id="navScam"></a>
+    <a href="#protect" id="navProtect"></a>
+    <a href="#test" id="navTest"></a>
+</nav>
+
+<section id="home" class="hero">
+    <h2 id="heroTitle"></h2>
+    <p id="heroText"></p>
+    <button id="startBtn" onclick="showMessage()"></button>
+</section>
+
+<section id="thief">
+    <h2 id="thiefTitle"></h2>
+    <div class="card" id="thiefContent"></div>
+</section>
+
+<section id="scam">
+    <h2 id="scamTitle"></h2>
+    <div class="card" id="scamContent"></div>
+</section>
+
+<section id="protect">
+    <h2 id="protectTitle"></h2>
+    <div class="card" id="protectContent"></div>
+</section>
+
+<section id="test">
+    <h2 id="testTitle"></h2>
+
+    <div class="quiz">
+        <h3 id="question"></h3>
+        <div id="answers"></div>
+        <p id="result"></p>
+        <button onclick="nextQuestion()" id="nextBtn"></button>
+        <h3 id="score"></h3>
+    </div>
+</section>
+
+<footer>
+    <p id="footerText"></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
